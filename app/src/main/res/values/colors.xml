@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="accent">#000000</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#595959</color>
+    <color name="divider">#D4D4D4</color>
+    <color name="danger">#404040</color>
+    <color name="success">#000000</color>
+    <color name="rule_row_bg">#EAEAEA</color>
+    <color name="primary_button_bg">#000000</color>
+    <color name="primary_button_disabled_bg">#E4E4E4</color>
+    <color name="primary_button_disabled_stroke">#CCCCCC</color>
+    <color name="primary_button_text_enabled">#FFFFFF</color>
+    <color name="primary_button_text_disabled">#737373</color>
+    <color name="secondary_button_bg">#FFFFFF</color>
+    <color name="secondary_button_disabled_bg">#F2F2F2</color>
+    <color name="secondary_button_stroke">#000000</color>
+    <color name="secondary_button_disabled_stroke">#C8C8C8</color>
+    <color name="secondary_button_text_enabled">#000000</color>
+    <color name="secondary_button_text_disabled">#737373</color>
+    <color name="ripple_primary">#33FFFFFF</color>
+    <color name="ripple_secondary">#1A000000</color>
+</resources>

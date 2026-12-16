@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Silencio de Llamadas</string>
+    <string name="app_title">Silencio de Llamadas</string>
+    <string name="app_subtitle">Bloquea las llamadas entrantes del teléfono y filtra las de WhatsApp.</string>
+    <string name="role_inactive">Filtro telefónico sin configurar</string>
+    <string name="role_active">Bloqueo telefónico activo</string>
+    <string name="role_disabled">Bloqueo telefónico apagado</string>
+    <string name="role_paused">Bloqueo telefónico en pausa</string>
+    <string name="role_limited">Bloqueo telefónico parcial</string>
+    <string name="role_unavailable">Filtrado telefónico no disponible</string>
+    <string name="role_explanation">El filtro rechaza todas las llamadas entrantes que Android le envía, incluidas las de tus contactos. Conservas tu app de teléfono.</string>
+    <string name="activate_role">Elegir como filtro de llamadas</string>
+    <string name="role_already_active">Filtro de llamadas asignado</string>
+    <string name="emergency_notice">Tras una llamada a emergencias, el filtro permite las llamadas del teléfono hasta las %1$s para que puedan devolverte la llamada.</string>
+    <string name="emergency_resume">Reanudar el bloqueo ahora</string>
+    <string name="master_title">Bloqueador general</string>
+    <string name="master_description">Al apagarlo, esta app deja de rechazar y silenciar llamadas del teléfono y de WhatsApp.</string>
+    <string name="contacts_permission_missing">Tus contactos aún pueden llamar. Toca aquí para conceder el permiso de contactos y bloquearlos también.</string>
+    <string name="contacts_permission_denied">Sin el permiso de contactos, tus contactos guardados pueden llamar.</string>
+    <string name="contacts_permission_settings">Concede «Contactos» en los permisos de la app para bloquear también a tus contactos.</string>
+    <string name="history_title">Historial reciente</string>
+    <string name="history_description">La app guarda hasta 100 registros en este teléfono y muestra los 20 más recientes. Una entrada de WhatsApp no confirma que se haya rechazado la llamada.</string>
+    <string name="empty_history">Aún no hay llamadas registradas.</string>
+    <string name="clear_history">Borrar historial local</string>
+    <string name="history_cleared">Historial borrado.</string>
+    <string name="history_clear_failed">No se pudo borrar el historial. Vuelve a intentarlo.</string>
+    <string name="history_item">%1$s · %2$s\n%3$s</string>
+    <string name="history_unknown_number">Número no disponible</string>
+    <string name="reason_exact">número bloqueado</string>
+    <string name="reason_prefix">prefijo bloqueado</string>
+    <string name="reason_unlisted">número no guardado</string>
+    <string name="reason_hidden">número oculto</string>
+    <string name="reason_all">bloqueo total</string>
+    <string name="reason_whatsapp_voice">llamada de WhatsApp</string>
+    <string name="reason_whatsapp_video">videollamada de WhatsApp</string>
+    <string name="reason_whatsapp_voice_sent">llamada de WhatsApp · solicitud de rechazo enviada</string>
+    <string name="reason_whatsapp_video_sent">videollamada de WhatsApp · solicitud de rechazo enviada</string>
+    <string name="reason_whatsapp_voice_detected">llamada de WhatsApp detectada sin enviar el rechazo</string>
+    <string name="reason_whatsapp_video_detected">videollamada de WhatsApp detectada sin enviar el rechazo</string>
+    <string name="history_whatsapp_unknown">Contacto de WhatsApp</string>
+    <string name="confirm_clear_title">¿Borrar el historial?</string>
+    <string name="confirm_clear_message">Se borrarán todos los registros de esta app, incluso los que no ves aquí. Los historiales de Teléfono y WhatsApp se conservarán.</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Borrar</string>
+
+    <!-- WhatsApp -->
+    <string name="whatsapp_listener_label">Bloqueo de llamadas de WhatsApp</string>
+    <string name="whatsapp_status_active">Filtro de WhatsApp activo</string>
+    <string name="whatsapp_status_paused">Filtro de WhatsApp en pausa</string>
+    <string name="whatsapp_status_inactive">Filtro de WhatsApp inactivo</string>
+    <string name="whatsapp_status_connecting">Filtro de WhatsApp sin conexión con Android</string>
+    <string name="whatsapp_check_access">Revisar acceso a notificaciones</string>
+    <string name="whatsapp_connecting_hint">Si el filtro no se conecta, desactiva y vuelve a activar el acceso a notificaciones de esta app. Revisa también el ahorro de batería.</string>
+    <string name="whatsapp_unsupported_device">Este teléfono no permite el acceso a notificaciones. El filtro de WhatsApp y el silencio con música no están disponibles.</string>
+    <string name="whatsapp_explanation">La app usa las notificaciones de WhatsApp y WhatsApp Business para intentar silenciar y rechazar llamadas y videollamadas entrantes. Puede oírse el timbre antes de que llegue el aviso.</string>
+    <string name="whatsapp_not_installed">Instala o habilita WhatsApp o WhatsApp Business para filtrar sus llamadas.</string>
+    <string name="whatsapp_two_apps">Los accesos a los ajustes abren WhatsApp. Configura WhatsApp Business por separado.</string>
+    <string name="whatsapp_grant_access">Dar acceso a notificaciones</string>
+    <string name="whatsapp_access_granted">Acceso concedido</string>
+    <string name="whatsapp_access_hint">Activa «Silencio de Llamadas» en «Acceso a notificaciones». Si Android restringe el ajuste, abre Información de la app → ⋮ → Permitir ajustes restringidos y vuelve a intentarlo.</string>
+    <string name="whatsapp_open_app_info">Abrir información de la app</string>
+    <string name="whatsapp_switch_title">Bloquear llamadas y videollamadas</string>
+    <string name="whatsapp_switch_description">Al apagarlo, dejan de rechazarse las llamadas de WhatsApp. El silencio con música y los ajustes de WhatsApp siguen vigentes.</string>
+    <string name="whatsapp_settings_unavailable">Abre Ajustes → Notificaciones → Acceso a notificaciones y activa «Silencio de Llamadas».</string>
+
+    <!-- Refuerzos -->
+    <string name="hardening_title">Refuerzos opcionales</string>
+    <string name="hardening_description">Los cambios de tono y pantalla completa se conservan aunque apagues el bloqueador. Puedes revertirlos en los mismos ajustes.</string>
+    <string name="quiet_music_title">Silenciar llamadas con música</string>
+    <string name="quiet_music_description">Pide a Android que silencie el timbre y la vibración mientras escuchas música o ves videos, incluso para llamadas permitidas. Requiere acceso a notificaciones.</string>
+    <string name="hardening_battery">Revisar optimización de batería</string>
+    <string name="hardening_battery_done">Optimización de batería desactivada</string>
+    <string name="hardening_battery_description">Excluir esta app de la optimización puede ayudar a que siga funcionando en segundo plano.</string>
+    <string name="hardening_autostart">Permitir el inicio automático</string>
+    <string name="hardening_autostart_description">Activa «Silencio de Llamadas» para que la app pueda iniciarse al reiniciar el teléfono.</string>
+    <string name="hardening_fullscreen">Revisar pantalla completa de WhatsApp</string>
+    <string name="hardening_fullscreen_description">Desactiva las notificaciones de pantalla completa de WhatsApp para reducir las interrupciones con la pantalla bloqueada.</string>
+    <string name="hardening_ringtone">Quitar el tono de llamadas en WhatsApp</string>
+    <string name="hardening_ringtone_description">En WhatsApp, ve a Ajustes → Notificaciones → Llamadas. Elige «Ninguno» en Tono y desactiva la vibración.</string>
+    <string name="hardening_unavailable">Esta opción no está disponible en tu versión de Android.</string>
+</resources>
